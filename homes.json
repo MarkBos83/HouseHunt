@@ -300,7 +300,7 @@
     "latitude": 52.16169406,
     "longitude": 5.41278532,
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -316,7 +316,7 @@
     "latitude": 52.1640035,
     "longitude": 5.40662977,
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -332,7 +332,7 @@
     "latitude": 52.1520277,
     "longitude": 5.3873496,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -348,7 +348,7 @@
     "latitude": 52.20591241,
     "longitude": 5.36943775,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -364,7 +364,7 @@
     "latitude": 52.1566028,
     "longitude": 5.4142963,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -380,7 +380,7 @@
     "latitude": 52.16225981,
     "longitude": 5.41048456,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -396,7 +396,7 @@
     "latitude": 52.20436103,
     "longitude": 5.42180096,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -406,13 +406,13 @@
     "living_area_m2": 97,
     "bedrooms": 3,
     "energy_label": "A",
-    "status": "sold subject to conditions",
+    "status": "sold",
     "url": "https://www.huislijn.nl/koopwoning/nederland/utrecht/4417976/ganzenstraat-120-amersfoort",
     "service_costs_eur": null,
     "latitude": 52.16485237,
     "longitude": 5.40837288,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -428,7 +428,7 @@
     "latitude": 52.14953489,
     "longitude": 5.41179959,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -444,7 +444,7 @@
     "latitude": 52.1866366,
     "longitude": 5.39785413,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -476,7 +476,7 @@
     "latitude": 52.2028,
     "longitude": 5.3677,
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -492,23 +492,7 @@
     "latitude": 52.2031,
     "longitude": 5.3681,
     "first_seen": "2026-11-28",
-    "last_seen": "2026-11-29",
-    "no_longer_listed": false
-  },
-  {
-    "source": "buurtje",
-    "address": "Turpijnplaats 65, 3813 JG Amersfoort",
-    "price_eur": 385000,
-    "living_area_m2": 104,
-    "bedrooms": 4,
-    "energy_label": "A",
-    "status": "available",
-    "url": "https://buurtje.nl/appartement/turpijnplaats-65-amersfoort/",
-    "service_costs_eur": null,
-    "latitude": 52.17,
-    "longitude": 5.3893,
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -524,23 +508,7 @@
     "latitude": 52.1859,
     "longitude": 5.3974,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
-    "no_longer_listed": false
-  },
-  {
-    "source": "buurtje",
-    "address": "Albert Schweitzersingel 18, 3822 BX Amersfoort",
-    "price_eur": 395000,
-    "living_area_m2": 89,
-    "bedrooms": 2,
-    "energy_label": "B",
-    "status": "available",
-    "url": "https://buurtje.nl/appartement/albert-schweitzersingel-18-amersfoort/",
-    "service_costs_eur": 177,
-    "latitude": 52.176,
-    "longitude": 5.4036,
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -556,7 +524,7 @@
     "latitude": 52.1638,
     "longitude": 5.4128,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -572,7 +540,23 @@
     "latitude": 52.1866,
     "longitude": 5.3979,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
+    "no_longer_listed": false
+  },
+  {
+    "source": "buurtje",
+    "address": "Turpijnplaats 65, 3813 JG Amersfoort",
+    "price_eur": 385000,
+    "living_area_m2": 104,
+    "bedrooms": 4,
+    "energy_label": "A",
+    "status": "under offer",
+    "url": "https://buurtje.nl/appartement/turpijnplaats-65-amersfoort/",
+    "service_costs_eur": null,
+    "latitude": 52.17,
+    "longitude": 5.3893,
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -588,7 +572,7 @@
     "latitude": 52.1652,
     "longitude": 5.4093,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -604,7 +588,7 @@
     "latitude": 52.1555,
     "longitude": 5.4161,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -620,7 +604,7 @@
     "latitude": 52.1517,
     "longitude": 5.3871,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -636,7 +620,23 @@
     "latitude": 52.2059,
     "longitude": 5.3694,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
+    "no_longer_listed": false
+  },
+  {
+    "source": "buurtje",
+    "address": "Albert Schweitzersingel 18, 3822 BX Amersfoort",
+    "price_eur": 395000,
+    "living_area_m2": 89,
+    "bedrooms": 2,
+    "energy_label": "B",
+    "status": "under offer",
+    "url": "https://buurtje.nl/appartement/albert-schweitzersingel-18-amersfoort/",
+    "service_costs_eur": 177,
+    "latitude": 52.176,
+    "longitude": 5.4036,
+    "first_seen": "2026-11-20",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -652,7 +652,7 @@
     "latitude": 52.1711,
     "longitude": 5.3894,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -668,7 +668,7 @@
     "latitude": 52.1649,
     "longitude": 5.4084,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -678,13 +678,13 @@
     "living_area_m2": 81,
     "bedrooms": 2,
     "energy_label": "A",
-    "status": "available",
+    "status": "under offer",
     "url": "https://buurtje.nl/appartement/baak-van-domburg-2-amersfoort/",
     "service_costs_eur": 168,
     "latitude": 52.2044,
     "longitude": 5.4218,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -700,7 +700,7 @@
     "latitude": 52.1721,
     "longitude": 5.3895,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -716,7 +716,7 @@
     "latitude": 52.1649,
     "longitude": 5.4084,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -726,13 +726,13 @@
     "living_area_m2": 99,
     "bedrooms": 2,
     "energy_label": "B",
-    "status": "available",
+    "status": "sold subject to conditions",
     "url": "https://buurtje.nl/appartement/otelloplaats-28-amersfoort/",
     "service_costs_eur": 557,
     "latitude": 52.1495,
     "longitude": 5.4118,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -748,7 +748,7 @@
     "latitude": 52.2029,
     "longitude": 5.368,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
@@ -758,13 +758,13 @@
     "living_area_m2": 92,
     "bedrooms": 2,
     "energy_label": "A",
-    "status": "available",
+    "status": "sold subject to conditions",
     "url": "https://buurtje.nl/appartement/prinses-julianaplein-28-amersfoort/",
     "service_costs_eur": 277,
     "latitude": 52.1497,
     "longitude": 5.3849,
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-29",
+    "last_seen": "2026-12-01",
     "no_longer_listed": false
   },
   {
